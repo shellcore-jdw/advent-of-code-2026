@@ -1,0 +1,9 @@
+# Puzzle inputs (AoC asks not to publish these)
+input
+QUESTIONS.md
+
+# Compiled binaries and C build files
+input_test
+*.o
+*.out
+
