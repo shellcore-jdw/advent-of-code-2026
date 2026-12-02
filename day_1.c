@@ -36,10 +36,15 @@ int main(void) {
     }
 
     if (found == 0) {
+      if (num_numbers == 900) {
+        return 1;
+      }
+
       list[num_numbers].number = numbers;
       list[num_numbers].count += 1;
       list[num_numbers].top = false;
       list[num_numbers].low = false;
+      
       num_numbers++;
     }
   }
